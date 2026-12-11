@@ -1,0 +1,28 @@
+{
+  "product": "scratch",
+  "require_ac_verification": true,
+  "tier_default": "async-review",
+  "verify_timeout_sec": 600,
+  "operator_signoff_for": [
+    "hard-gate"
+  ],
+  "max_stories_per_run": 20,
+  "security_review_required": true,
+  "security_review_kind": "review",
+  "human_auth_required": true,
+  "stage_contracts": true,
+  "transition_records": true,
+  "human_before_work": true,
+  "reviewer_runs": true,
+  "ledger_id": "582644e5c74b773462d7d61c34f071dd",
+  "security_checks": {
+    "from_tier": "async-review",
+    "commands": [
+      "sast",
+      "deps"
+    ]
+  },
+  "pr_ci": "required",
+  "base_branch": "main",
+  "integration": "pr"
+}
